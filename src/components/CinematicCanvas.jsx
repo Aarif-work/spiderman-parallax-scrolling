@@ -27,11 +27,11 @@ const CinematicCanvas = () => {
     const getFramePath = (index) => {
       if (index <= framesCount1) {
         const paddedIndex = index.toString().padStart(3, '0');
-        return `/fram1/ezgif-frame-${paddedIndex}.jpg`;
+        return `${import.meta.env.BASE_URL}fram1/ezgif-frame-${paddedIndex}.jpg`;
       } else {
         const adjustedIndex = index - framesCount1;
         const paddedIndex = adjustedIndex.toString().padStart(3, '0');
-        return `/fram2/ezgif-frame-${paddedIndex}.jpg`;
+        return `${import.meta.env.BASE_URL}fram2/ezgif-frame-${paddedIndex}.jpg`;
       }
     };
 
