@@ -103,7 +103,7 @@ function App() {
 
       <div className="final-section">
         <div className="final-image">
-          <img src="/final_shot.jpg" alt="Final Shot" />
+          <img src={`${import.meta.env.BASE_URL}final_shot.jpg`} alt="Final Shot" />
         </div>
         <div className="final-text">
           <h1>The Final Stand</h1>
